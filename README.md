@@ -22,6 +22,7 @@
 ### 🔭 What I build on my own
 
 - 🔎 **[Scout](https://github.com/david-galdamez/scout)** — local file search engine in Rust: hand-written inverted index on `sled` with atomic multi-tree transactions, name-prefix match falling back to BM25 content search (~7 ms per query over 2,800+ files), `(device, inode)` file identity so renames become in-place reindexes, parallel indexing, `notify`-driven reindexing with a hand-written debounce, and a `ratatui` TUI.
+- 🗄️ **[storage-engine](https://github.com/david-galdamez/storage-engine)** *(work in progress)* — a document database written from scratch in Rust. Early stage: the core key-value layer (get / set / delete / scan) is in place, with a strict Clippy profile (`pedantic` + `nursery`, and `unwrap`, `expect`, `panic`, unchecked indexing and arithmetic all denied) so the engine can't panic on bad input.
 - 🏦 **[pdm-backend](https://github.com/david-galdamez/pdm-backend)** — personal & shared-finance backend in Go: real-time WebSocket sync via a mutex-protected connection map and broadcast channel, each upgrade gated by a JWT ownership check; email moved out of the request path through RabbitMQ and a worker; rate limiting, tests, GitHub Actions CI, Docker, graceful shutdown.
 - 🦎 **[Smile Routine](https://github.com/david-galdamez/smile-routine-backend)** — a dependency-light Go backend on `net/http` and `sqlc`: no framework, no ORM.
 - 🐒 **[Monkey Interpreter](https://github.com/david-galdamez/monkey-interpreter)** — the Monkey language in Rust, porting Go's interface-based design to Rust's trait system.
