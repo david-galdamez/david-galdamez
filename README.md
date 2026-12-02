@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I'm David</h1>
-<h3 align="center">Backend Engineer — Go & Rust</h3>
+<h3 align="center">Backend Engineer — TypeScript/Node.js · Go · Rust</h3>
 
 <p align="center">
-  Building systems-level and API-driven software. Currently focused on Go for backend/remote work, with Rust as an ongoing deep-dive into systems programming.
+  I build APIs and concurrent systems, and I care about correctness on persistent state.<br/>
+  Based in El Salvador (UTC-6) · English C1 · open to remote work.
 </p>
 
 <p align="center">
@@ -12,30 +13,35 @@
 
 ---
 
-### 🔭 What I'm building
+### 💼 What I do at work
 
-- 🏦 **[pdm-backend](https://github.com/david-galdamez/pdm-backend)** — backend for a personal & shared-finance app in Go: JWT auth, real-time WebSocket sync with mutex-protected connections, CORS allowlisting, tested and CI'd via GitHub Actions, containerized with Docker.
-- 🔎 **[Scout](https://github.com/david-galdamez/scout)** — a local file search engine in Rust with a hand-rolled inverted index over `sled`, BM-25 ranked content search, parallel filesystem indexing, and a `ratatui` terminal UI.
-- 🦎 **[Smile Routine](https://github.com/david-galdamez/smile-routine-backend)** — a dependency-light Go backend built directly on `net/http` and `sqlc`, no framework, no ORM.
-- 🐒 **[Monkey Interpreter](https://github.com/david-galdamez/monkey-interpreter)** — the Monkey language, implemented in Rust, porting Go's interface-based design to Rust's trait system.
+- 🏥 **Ministry of Health of El Salvador** — lead backend developer on the rebuild of a fixed-asset system (5,000+ assets): a 2009 Visual Basic desktop app replaced by Vue 3 over an Express/TypeScript REST API. Designed the data model, migrated all data from SQL Server to PostgreSQL 16 with the API running on both during cutover, added 2FA, remediated 200+ dependency vulnerabilities, and built unit, integration, database and AI-driven E2E tests with Claude Code. I also mentor a second developer on the project.
+- 🩺 Built user management and REST integration APIs for a national patient-tracking system (hundreds of staff, 1M+ patients).
+- ⛪ **Volunteer at Fundación San Pablo** — co-develop a community platform for ~600 members (React, TanStack Query, Express, MongoDB, Redis), and designed and delivered **Redil App** solo (Astro, PostgreSQL), replacing spreadsheet attendance tracking with role-based tools and passwordless check-in.
 
-### 🌱 Currently
+### 🔭 What I build on my own
 
-- Deepening Go for backend/distributed systems work, and Rust for systems-level programming.
-- Studying system design fundamentals (load balancing, caching, data modeling at scale).
-- Contributing as a volunteer developer to a community platform (TypeScript, Node/Express, MongoDB, Redis, Firebase).
-- Open to **remote backend roles** in Go or Rust.
+- 🔎 **[Scout](https://github.com/david-galdamez/scout)** — local file search engine in Rust: hand-written inverted index on `sled` with atomic multi-tree transactions, name-prefix match falling back to BM25 content search (~7 ms per query over 2,800+ files), `(device, inode)` file identity so renames become in-place reindexes, parallel indexing, `notify`-driven reindexing with a hand-written debounce, and a `ratatui` TUI.
+- 🏦 **[pdm-backend](https://github.com/david-galdamez/pdm-backend)** — personal & shared-finance backend in Go: real-time WebSocket sync via a mutex-protected connection map and broadcast channel, each upgrade gated by a JWT ownership check; email moved out of the request path through RabbitMQ and a worker; rate limiting, tests, GitHub Actions CI, Docker, graceful shutdown.
+- 🦎 **[Smile Routine](https://github.com/david-galdamez/smile-routine-backend)** — a dependency-light Go backend on `net/http` and `sqlc`: no framework, no ORM.
+- 🐒 **[Monkey Interpreter](https://github.com/david-galdamez/monkey-interpreter)** — the Monkey language in Rust, porting Go's interface-based design to Rust's trait system.
 
 ### 🛠️ Tech Stack
 
-**Languages:** Go, Rust, TypeScript, Java, C#
+**Languages:** TypeScript/JavaScript, Go, Rust, SQL
 
-**Backend:** Gin, net/http, Express, ASP.NET, Spring Boot
+**Backend:** Node.js, Express, Gin, net/http, tokio, REST & OpenAPI, WebSockets, RabbitMQ, JWT, 2FA, RBAC
 
-**Data:** PostgreSQL, MongoDB, sqlc, GORM, Redis, sled
+**Data:** PostgreSQL, SQL Server, MongoDB, Redis, sled · relational modeling & database migration
 
-**Concurrency / Systems:** goroutines & channels, Rust threads/Mutex, filesystem watching
+**Frontend:** Vue 3, React, Next.js, TanStack Query, Astro
 
-**Tools:** Docker, Git, GitHub Actions, REST APIs, WebSockets
+**Delivery & Tools:** unit/integration/database testing, Docker, GitHub Actions, Linux, Git, Jira, Claude Code
+
+### 🌱 Currently
+
+- Studying for the AWS Certified Solutions Architect – Associate.
+- Studying Computer Engineering (Ingeniería Informática) at UCA, expected December 2028.
+- Open to **remote backend roles** in TypeScript/Node.js, Go or Rust.
 
 ---
